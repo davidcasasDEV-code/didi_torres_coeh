@@ -1,0 +1,14 @@
+{
+  "aliado": "Torres Coeh",
+  "etiqueta": "Aliado - Torres Coeh",
+  "prefijo": "Aliado-Torres-Coeh",
+  "bucket": "aliado-torres-coeh-portal",
+  "portal": "Choferes Torres Coeh",
+  "empresa": "Torres Coeh",
+  "domicilio": "",
+  "archivo": "Torres_Coeh",
+  "novedades_desde": "3.0.0",
+  "contactos": [
+    { "nombre": "David Alejandro Casas López", "tel": "8118002801" }
+  ]
+}
